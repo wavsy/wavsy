@@ -24,7 +24,7 @@ export async function Hero() {
       {/* Phones: content starts at the top instead of being centred, so when the
           web fonts replace the fallback and the title changes height, the mark,
           badge and title stay put (no layout shift). */}
-      <Container className="relative grid min-h-[100dvh] content-start gap-10 pb-16 pt-[calc(var(--header-h)+2rem)] lg:grid-cols-[1.05fr_0.95fr] lg:content-center lg:items-center lg:gap-6 lg:pb-20 lg:pt-[var(--header-h)]">
+      <Container className="relative grid min-h-[100dvh] content-start gap-10 pb-16 pt-[calc(var(--header-h)+2rem)] lg:grid-cols-[1.35fr_0.65fr] lg:content-center lg:items-center lg:gap-6 lg:pb-20 lg:pt-[var(--header-h)]">
         <div className="hero-copy order-2 min-w-0 lg:order-1">
           <Link
             href={pathFor(locale, "ai")}
@@ -39,7 +39,8 @@ export async function Hero() {
               →
             </span>
           </Link>
-          <h1 className="max-w-[11ch] hyphens-auto break-words font-display text-[clamp(2.5rem,8.5vw,6.25rem)] leading-[0.92] tracking-[-0.05em]">
+          {/* Sized so the longest word („Дигитализираме“, about 10.5em) always fits on one line. */}
+          <h1 className="break-words font-display text-[clamp(2rem,8.6vw,3.5rem)] leading-[0.95] tracking-[-0.05em] lg:text-[clamp(3rem,4.4vw,4.25rem)]">
             <span className="block">{t("titleLine1")}</span>
             <span className="ai-gradient-text block">{t("titleLine2")}</span>
           </h1>

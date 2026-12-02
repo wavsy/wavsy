@@ -6,8 +6,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { CenterActivate } from "@/components/motion/CenterActivate";
 import { currentLocale } from "@/lib/locale";
 import { pathFor } from "@/lib/routes";
-
-export const serviceIds = ["websites", "apps", "maintenance", "automation"] as const;
+import { serviceKeys as serviceIds } from "@/lib/llms";
 
 // Big rows that fill with the brand gradient from the left on hover, as on
 // studio sites. On touch screens they stay as calm cards. The AI row links to
@@ -27,11 +26,11 @@ export async function ServiceRows({ heading: Heading = "h2" }: { heading?: "h2" 
               data-center
               className="fill-row group relative overflow-hidden rounded-2xl border border-mist bg-white transition-transform duration-200 active:scale-[0.985]"
             >
-              <div className="relative grid gap-4 p-6 md:grid-cols-[4.5rem_1fr_1.1fr] md:items-center md:gap-10 md:p-9 lg:grid-cols-[4.5rem_1fr_1.1fr_7.5rem]">
+              <div className="relative grid gap-4 p-6 md:grid-cols-[4.5rem_minmax(0,1.15fr)_minmax(0,1fr)] md:items-center md:gap-10 md:p-9 lg:grid-cols-[4.5rem_minmax(0,1.15fr)_minmax(0,1fr)_7.5rem]">
                 <p className="font-display text-sm tracking-[0.12em] text-navy transition-colors duration-300 group-hover:text-white/70 group-data-[center-active]:text-white/70">
                   {String(index + 1).padStart(2, "0")}
                 </p>
-                <Heading className="font-display text-3xl tracking-[-0.04em] transition-colors duration-300 group-hover:text-white group-data-[center-active]:text-white md:text-[2.5rem]">
+                <Heading className="break-words font-display text-3xl tracking-[-0.04em] transition-colors duration-300 group-hover:text-white group-data-[center-active]:text-white md:text-[2.25rem]">
                   {t(`items.${id}.title`)}
                 </Heading>
                 <div>

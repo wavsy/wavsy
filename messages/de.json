@@ -1,25 +1,25 @@
 {
   "_review": "NEEDS HUMAN REVIEW",
   "meta": {
-    "homeTitle": "Wavsy — Eine Website, die für dich arbeitet",
-    "homeDescription": "Wavsy baut moderne Websites und Web-Apps für Unternehmen, die mehr Vertrauen und mehr Anfragen wollen. Zwei Personen. Direkter Kontakt.",
+    "homeTitle": "Wavsy — Wir digitalisieren Unternehmen",
+    "homeDescription": "Wavsy baut individuelle Software, KI-Systeme und Webplattformen, die Unternehmen antreiben. Sie arbeiten direkt mit den Ingenieuren, die sie bauen.",
     "servicesTitle": "Leistungen — Wavsy",
-    "servicesDescription": "Websites, Web-Apps, Betreuung und Automatisierung. Zwei Arbeitsweisen. Der Preis wird gemeinsam festgelegt.",
+    "servicesDescription": "Individuelle Software, KI-Systeme und Automatisierung, Websites und Onlineshops, Betreuung und Weiterentwicklung. Der Preis wird gemeinsam festgelegt.",
     "aiTitle": "KI-Systeme nach Maß — Wavsy",
     "aiDescription": "KI-Assistenten, Agenten und Automatisierungen, gebaut nach der Arbeitsweise Ihres Unternehmens. Erst ein Pilot, echte Ergebnisse, immer ein Mensch in der Schleife.",
     "portfolioTitle": "Portfolio — Wavsy",
-    "portfolioDescription": "Ausgewählte Websites und Web-Apps von Wavsy.",
+    "portfolioDescription": "Plattformen, Software und Websites von Wavsy.",
     "aboutTitle": "Über uns — Wavsy",
-    "aboutDescription": "Wavsy ist ein Zwei-Personen-Studio. Du sprichst direkt mit den Menschen, die die Website bauen.",
+    "aboutDescription": "Wavsy ist ein Ingenieurstudio. Sie sprechen direkt mit den Menschen, die das System bauen.",
     "contactTitle": "Kontakt — Wavsy",
-    "contactDescription": "Erzähl uns, was du brauchst. Wir antworten innerhalb von 2 Kalendertagen.",
+    "contactDescription": "Erzählen Sie uns, was Sie brauchen. Wir antworten innerhalb von 2 Kalendertagen.",
     "privacyTitle": "Datenschutz — Wavsy",
     "privacyDescription": "Wie Wavsy Daten aus Anfragen und Bewerbungen erhebt und verwendet.",
     "cookiesTitle": "Cookies — Wavsy",
     "cookiesDescription": "Cookie-Informationen für wavsy.dev.",
     "careersTitle": "Karriere — Wavsy",
-    "careersDescription": "Vertrieb & Business Development bei Wavsy — komplett remote, nur Provision, mit Anleitung von den Gründern. Oder schreib uns ohne Anzeige.",
-    "ogImageAlt": "Der Wavsy-Slogan „Eine Website, die für dich arbeitet.“ auf dunkelblauem Hintergrund mit einer Welle und der Adresse wavsy.dev"
+    "careersDescription": "Vertrieb & Business Development bei Wavsy — komplett remote, nur Provision, mit Anleitung von den Gründern. Oder schreiben Sie uns ohne Anzeige.",
+    "ogImageAlt": "Der Wavsy-Slogan „Wir digitalisieren Unternehmen.“ auf dunkelblauem Hintergrund mit einer Welle und der Adresse wavsy.dev"
   },
   "nav": {
     "home": "Start",
@@ -37,8 +37,8 @@
     "main": "Hauptnavigation"
   },
   "footer": {
-    "tagline": "Eine Website, die für dich arbeitet.",
-    "studio": "Zwei Personen. Direkter Kontakt.",
+    "tagline": "Wir digitalisieren Unternehmen.",
+    "studio": "Software, die Unternehmen antreibt. Direkter Kontakt zu den Ingenieuren.",
     "emailLabel": "E-Mail",
     "contactLabel": "Kontakt",
     "response": "Wir antworten innerhalb von 2 Kalendertagen.",
@@ -55,9 +55,9 @@
   },
   "hero": {
     "eyebrow": "Wavsy",
-    "titleLine1": "Eine Website,",
-    "titleLine2": "die für dich arbeitet.",
-    "body": "Wir machen moderne Websites und Web-Apps für Unternehmen, die mehr Vertrauen und mehr Anfragen wollen.",
+    "titleLine1": "Wir digitalisieren Unternehmen.",
+    "titleLine2": "Mit Software, die sie antreibt.",
+    "body": "Wir bauen individuelle Software, KI-Systeme und Webplattformen — von der ersten Idee bis zu einem System, mit dem Ihr ganzes Team arbeitet.",
     "primary": "Angebot anfragen",
     "secondary": "Arbeit ansehen",
     "new": "Neu",
@@ -70,35 +70,35 @@
     "emptyName": "Projekt",
     "emptyLabel": "Bald",
     "emptyHint": "Die ersten öffentlichen Projekte erscheinen hier.",
-    "marquee": "Websites und Systeme, die schon laufen",
+    "marquee": "Systeme und Websites, die schon laufen",
     "view": "Ansehen"
   },
   "services": {
     "title": "Was wir tun",
     "pageTitle": "Leistungen",
-    "lead": "Vier Dinge. Keine Pakete auf dieser Seite — der Preis wird gemeinsam festgelegt.",
-    "priceNote": "Der genaue Preis hängt vom Umfang ab. Besser wir sprechen.",
+    "lead": "Von einer Plattform bis zur Digitalisierung des ganzen Unternehmens. Keine fertigen Pakete — Umfang und Preis werden gemeinsam festgelegt.",
+    "priceNote": "Der genaue Preis hängt von Umfang und Zielen ab. Sprechen wir darüber.",
     "cta": "Angebot anfragen",
     "items": {
       "websites": {
-        "title": "Websites",
-        "sentence": "Eine Website, die dein Geschäft klar zeigt und Anfragen sammelt.",
-        "audience": "Für Praxen, Kanzleien, Restaurants, Salons und andere Dienste, die online seriös wirken wollen."
+        "title": "Websites und Onlineshops",
+        "sentence": "Schnelle Websites und Shops, die das Unternehmen klar zeigen und Anfragen und Bestellungen bringen.",
+        "audience": "Für Unternehmen, die einen starken Online-Auftritt brauchen oder online verkaufen wollen."
       },
       "apps": {
-        "title": "Webanwendungen",
-        "sentence": "Ein Werkzeug um deinen Ablauf — kein Template, etwas, das ihr jeden Tag nutzt.",
-        "audience": "Für Unternehmen, die mehr als eine Infoseite brauchen."
+        "title": "Individuelle Software",
+        "sentence": "Plattformen, Portale und interne Systeme, gebaut um Ihre Abläufe, nicht um ein Template.",
+        "audience": "Für Unternehmen, die mit Tabellen, Papier oder mehreren unverbundenen Programmen arbeiten und ein System wollen."
       },
       "maintenance": {
-        "title": "Betreuung",
-        "sentence": "Nach dem Start bleiben wir. Korrekturen, kleine Änderungen, Ruhe.",
-        "audience": "Für Menschen, die sich nicht jeden Monat um die Website kümmern wollen."
+        "title": "Betreuung und Weiterentwicklung",
+        "sentence": "Nach dem Start bleiben wir: Sicherheit, Updates und neue Funktionen, während das Unternehmen wächst.",
+        "audience": "Für Unternehmen, deren System laufen soll, ohne dass sie sich um die Technik kümmern."
       },
       "automation": {
-        "title": "KI-Assistenten und Automatisierung",
-        "sentence": "Ein Assistent auf der Website oder Automatisierung wiederkehrender Arbeit.",
-        "audience": "Für Unternehmen, die schon eine Website haben und weniger Handarbeit wollen."
+        "title": "KI-Systeme und Automatisierung",
+        "sentence": "KI-Assistenten, Agenten und Automatisierungen, die wiederkehrende Arbeit übernehmen und sich mit Ihren Programmen verbinden.",
+        "audience": "Für Teams, die Stunden mit Handarbeit, E-Mails und Kopieren zwischen Systemen verlieren."
       }
     }
   },
@@ -418,80 +418,80 @@
   "engagement": {
     "title": "Zwei Arten zu arbeiten",
     "recommended": "Empfohlen",
-    "cta": "Schreib uns",
+    "cta": "Schreiben Sie uns",
     "handoff": {
       "title": "Umsetzung und Übergabe",
       "steps": "Gespräch und Plan → Umsetzung → Übergabe.",
-      "pay": "Du zahlst einmal. Du bekommst vollen Zugang und den Code. Betreuung ist optional.",
-      "for": "Für Firmen mit einer technischen Person im Haus."
+      "pay": "Sie zahlen einmal. Sie bekommen vollen Zugang und den Code. Betreuung ist optional.",
+      "for": "Für Unternehmen mit eigenem IT-Team oder einer technischen Person im Haus."
     },
     "care": {
       "title": "Umsetzung und Betreuung",
       "steps": "Gespräch und Plan → Umsetzung → Wir betreuen sie jeden Monat.",
-      "pay": "Du zahlst die Umsetzung und eine monatliche Gebühr. Änderungen machen wir.",
-      "for": "Für Firmen, die sich nicht damit beschäftigen wollen."
+      "pay": "Sie zahlen die Umsetzung und eine monatliche Gebühr. Änderungen machen wir.",
+      "for": "Für Unternehmen, die sich auf ihr Geschäft konzentrieren wollen."
     }
   },
   "faq": {
     "title": "Fragen",
     "items": [
       {
-        "q": "Wie lange dauert die Umsetzung?",
-        "a": "Eine typische Unternehmenswebsite ist in etwa 3 Wochen online, sobald Texte, Fotos und ein klares Briefing da sind. Ein größerer Shop oder eine App kann länger dauern — das steht im Angebot, bevor wir starten."
+        "q": "Wie lange dauert ein Projekt?",
+        "a": "Eine Website ist meist in etwa 3 Wochen online, sobald Texte, Fotos und ein klares Briefing da sind. Eine Plattform oder ein internes System wird in Etappen gebaut, und die Frist jeder Etappe steht im Angebot, bevor wir starten."
       },
       {
         "q": "Was ist der Unterschied zwischen den zwei Arbeitsweisen?",
-        "a": "Umsetzung und Übergabe: wir bauen die Website und geben dir vollen Zugang und den Code. Danach liegen Änderungen bei dir, außer du nimmst Betreuung. Umsetzung und Betreuung: wir bleiben jeden Monat und kümmern uns um die Änderungen."
+        "a": "Umsetzung und Übergabe: Wir bauen das System und geben Ihnen vollen Zugang und den Code. Danach liegen Änderungen bei Ihnen, außer Sie nehmen Betreuung dazu. Umsetzung und Betreuung: Wir bleiben jeden Monat und kümmern uns um die Änderungen."
       },
       {
-        "q": "Kann ich später von einer zur anderen wechseln?",
-        "a": "Ja. Du kannst mit Übergabe starten und später monatliche Betreuung nehmen. Oder die Betreuung beenden und die Website selbst übernehmen. Den Wechsel erklären wir ohne versteckte Klauseln."
+        "q": "Können wir später von einer zur anderen wechseln?",
+        "a": "Ja. Sie können mit Übergabe starten und später monatliche Betreuung nehmen. Oder die Betreuung beenden und das System selbst übernehmen. Den Wechsel erklären wir ohne versteckte Klauseln."
       },
       {
         "q": "Was umfasst die monatliche Betreuung?",
-        "a": "Kleine Text- und Seitenänderungen, Sicherheit, Sicherungen und Hilfe, wenn etwas ausfällt. Größere neue Funktionen werden extra vereinbart. Der Basisplan reicht für die meisten Firmen."
+        "a": "Kleine Änderungen, Sicherheit, Updates, Sicherungen und Hilfe, wenn etwas ausfällt. Größere neue Funktionen werden extra vereinbart. Der Basisplan reicht für die meisten Unternehmen."
       },
       {
-        "q": "Schreibe ich die Texte und liefere die Fotos?",
-        "a": "Ja. Du lieferst den Inhalt zum Geschäft — Texte, Fotos, Logo. Wir bauen die Website darum. Fehlt etwas, sagen wir es, bevor Zeit verloren geht."
+        "q": "Wer liefert die Inhalte?",
+        "a": "Sie kennen Ihr Unternehmen, deshalb kommen Texte, Fotos und Daten von Ihnen. Wir bauen das System darum. Fehlt etwas, sagen wir es, bevor Zeit verloren geht."
       },
       {
-        "q": "Zahle ich im Voraus?",
+        "q": "Gibt es eine Vorauszahlung?",
         "a": "Ja. 50 % zum Start, den Rest vor dem Launch. Umfang und Preis sind klar, bevor wir beginnen."
       },
       {
-        "q": "Wem gehören Website und Code, nachdem ich bezahlt habe?",
-        "a": "Dir. Nach der letzten Zahlung bekommst du vollen Zugang und den Code. Nichts bleibt bei uns gesperrt."
+        "q": "Wem gehören System und Code nach der Zahlung?",
+        "a": "Ihnen. Nach der letzten Zahlung bekommen Sie vollen Zugang und den Code. Nichts bleibt bei uns gesperrt."
       },
       {
-        "q": "Was passiert, wenn ich mit dem Design nicht zufrieden bin?",
+        "q": "Was passiert, wenn Ihnen das Design nicht gefällt?",
         "a": "Im Angebot sind zwei Design-Korrekturrunden. Wir schreiben auf, was wir ändern, und machen es. Wächst der Umfang, sagen wir das, bevor wir weiterarbeiten."
       },
       {
-        "q": "Arbeitet ihr auch mit Kunden außerhalb von Sofia?",
-        "a": "Ja. Wir arbeiten mit Unternehmen aus ganz Bulgarien und aus dem Ausland. Die Gespräche laufen online, und bei Bedarf treffen wir uns vor Ort."
+        "q": "Arbeiten Sie auch mit Kunden außerhalb Bulgariens?",
+        "a": "Ja. Wir arbeiten mit Unternehmen in Bulgarien und im Ausland, auf Bulgarisch, Englisch und Deutsch. Die Gespräche laufen online, und bei Bedarf treffen wir uns vor Ort."
       }
     ]
   },
   "process": {
     "title": "So arbeiten wir",
-    "lead": "Eine typische Unternehmenswebsite kann in etwa 3 Wochen online sein.",
+    "lead": "Jedes Projekt durchläuft dieselben klaren Schritte — vom ersten Gespräch bis zum System, das läuft.",
     "steps": [
       {
         "title": "Gespräch",
-        "body": "Du sagst, was du brauchst. Wir fragen, was fehlt."
+        "body": "Sie erzählen uns, wie Sie arbeiten und was Sie brauchen. Wir fragen, was fehlt."
       },
       {
         "title": "Angebot",
-        "body": "Klarer Umfang und Preis, bevor wir starten. Keine Überraschungen unterwegs."
+        "body": "Klarer Umfang, Frist und Preis, bevor wir starten. Keine Überraschungen unterwegs."
       },
       {
         "title": "Umsetzung",
-        "body": "Wir bauen die Website. Wir schreiben, wenn es etwas zu sehen gibt."
+        "body": "Wir bauen das System in Etappen und zeigen Ihnen jeden funktionierenden Schritt."
       },
       {
         "title": "Launch und Betreuung",
-        "body": "Wir gehen live. Wir bleiben, wenn du das möchtest."
+        "body": "Wir gehen live. Wir bleiben, wenn Sie das möchten."
       }
     ],
     "film": {
@@ -503,7 +503,7 @@
       ],
       "offerTitle": "Angebot",
       "offer": [
-        "Design für deine Marke",
+        "Design für Ihre Marke",
         "Umsetzung mit Next.js",
         "Texte und SEO",
         "Launch und Domain"
@@ -518,10 +518,10 @@
     }
   },
   "team": {
-    "title": "Zwei Personen",
+    "title": "Direkt mit den Ingenieuren",
     "pageTitle": "Über uns",
-    "lead": "Du sprichst direkt mit den Menschen, die die Website bauen. Keine Zwischenstellen und keine Nachrichtenkette.",
-    "body": "Wavsy ist ein Studio von zwei Personen. Wir machen Websites für kleine und mittlere Dienstleister — Praxen, Kanzleien, Restaurants, Berater und andere.",
+    "lead": "Sie sprechen direkt mit den Menschen, die das System bauen. Keine Zwischenstellen und keine Nachrichtenkette.",
+    "body": "Wavsy ist ein Ingenieurstudio für individuelle Software, KI-Systeme und Webplattformen. Wir arbeiten mit Unternehmen aus vielen Branchen — von Produktion und Dienstleistung bis Bildung und Sport.",
     "photoPending": "Foto folgt",
     "linkedin": "LinkedIn",
     "linkedinAria": "LinkedIn-Profil von {name}",
@@ -554,39 +554,39 @@
     "title": "Warum Wavsy",
     "items": [
       {
-        "display": "~3 Wochen",
-        "body": "Eine typische Website ist in etwa drei Wochen online."
+        "display": "Schritt für Schritt",
+        "body": "Ein großes System entsteht in Etappen. Bei jedem Schritt sehen Sie eine funktionierende Version."
       },
       {
         "display": "Klares Angebot",
-        "body": "Umfang und Preis werden vereinbart, bevor wir starten."
+        "body": "Umfang, Frist und Preis werden vereinbart, bevor wir starten."
       },
       {
         "display": "Nach dem Launch",
-        "body": "Betreuung, Verbesserungen, Assistenten — wenn du sie brauchst."
+        "body": "Betreuung, Verbesserungen und neue Funktionen, während das Unternehmen wächst."
       },
       {
         "display": "Direkter Kontakt",
-        "body": "Zwei Personen. Keine Account-Manager."
+        "body": "Sie sprechen mit den Ingenieuren, nicht mit Account-Managern."
       }
     ]
   },
   "contact": {
-    "title": "Hast du eine Idee?",
-    "titleLine2": "Erzähl uns.",
+    "title": "Haben Sie eine Idee?",
+    "titleLine2": "Erzählen Sie uns davon.",
     "pageTitle": "Kontakt",
-    "lead": "Fülle das Formular für WhatsApp aus. Oder schreib uns in Viber — ohne Formular. Wir antworten innerhalb von 2 Kalendertagen.",
+    "lead": "Füllen Sie das Formular für WhatsApp aus oder schreiben Sie uns direkt in Viber, ohne Formular. Wir antworten innerhalb von 2 Kalendertagen.",
     "emailLabel": "E-Mail",
     "response": "Wir antworten innerhalb von 2 Kalendertagen.",
-    "emailHint": "Wenn du magst, schreib direkt an die E-Mail.",
-    "viberHint": "Das Formular musst du dafür nicht ausfüllen — es öffnet sich direkt ein Chat.",
+    "emailHint": "Wenn Sie möchten, schreiben Sie direkt an die E-Mail.",
+    "viberHint": "Das Formular müssen Sie dafür nicht ausfüllen — der Chat öffnet sich direkt.",
     "fields": {
       "name": "Name",
       "company": "Firma",
       "email": "E-Mail",
       "phone": "Telefon",
       "projectType": "Projektart",
-      "message": "Was du brauchst",
+      "message": "Was Sie brauchen",
       "contactHint": "E-Mail, Telefon oder beides.",
       "viber": "Per Viber schreiben",
       "pendingViber": "Viber wird geöffnet…",
@@ -595,42 +595,42 @@
     },
     "projectTypes": {
       "empty": "Bitte wählen",
-      "website": "Website",
-      "app": "Webanwendung",
+      "website": "Website oder Onlineshop",
+      "app": "Individuelle Software oder Plattform",
       "maintenance": "Betreuung",
-      "automation": "KI-Assistent oder Automatisierung",
-      "unsure": "Ich bin unsicher"
+      "automation": "KI-System oder Automatisierung",
+      "unsure": "Noch unklar"
     },
     "errors": {
       "name": "Bitte einen Namen schreiben.",
       "contact": "Bitte E-Mail oder Telefon — mindestens eines.",
       "email": "Diese E-Mail sieht nicht gültig aus.",
       "projectType": "Bitte eine Projektart wählen.",
-      "message": "Bitte kurz schreiben, was du brauchst.",
-      "config": "Das Formular ist nicht eingerichtet. Schreib an die E-Mail.",
-      "generic": "Etwas ist schiefgelaufen. Versuch es erneut oder schreib an die E-Mail."
+      "message": "Bitte kurz schreiben, was Sie brauchen.",
+      "config": "Das Formular ist nicht eingerichtet. Bitte schreiben Sie an die E-Mail.",
+      "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie an die E-Mail."
     },
     "honeypotSuccess": "Danke. Wenn die Anfrage echt ist, melden wir uns innerhalb von 2 Kalendertagen."
   },
   "legal": {
     "privacyTitle": "Datenschutz",
-    "privacyNote": "Wir erheben so wenig wie nötig — und nur, um dir zu antworten.",
+    "privacyNote": "Wir erheben so wenig wie nötig — und nur, um Ihnen zu antworten.",
     "privacySections": {
       "who": {
         "title": "Wer wir sind",
-        "body": "Wavsy ist ein Zwei-Personen-Webstudio in Sofia, Bulgarien. Wir entscheiden, wie die Daten genutzt werden, die du uns sendest."
+        "body": "Wavsy ist ein Softwarestudio in Sofia, Bulgarien. Wir entscheiden, wie die Daten genutzt werden, die Sie uns senden."
       },
       "data": {
         "title": "Was wir erheben",
-        "body": "Über das Anfrageformular: Name, Firma falls angegeben, E-Mail und/oder Telefon, Projektart und deine Nachricht. Wenn du uns per E-Mail schreibst, erhalten wir, was du sendest. Über das Karriereformular: Name, E-Mail, Telefon falls angegeben, wo du bist, LinkedIn falls angegeben, wie du arbeiten willst und deine Geschichte. Einen Lebenslauf lädst du auf der Website nicht hoch."
+        "body": "Über das Anfrageformular: Name, Firma falls angegeben, E-Mail und/oder Telefon, Projektart und Ihre Nachricht. Wenn Sie uns per E-Mail schreiben, erhalten wir, was Sie senden. Über das Karriereformular: Name, E-Mail, Telefon falls angegeben, wo Sie sind, LinkedIn falls angegeben, wie Sie arbeiten möchten und Ihre Geschichte. Einen Lebenslauf laden Sie auf der Website nicht hoch."
       },
       "use": {
         "title": "Wofür wir sie nutzen",
-        "body": "Nur um dir zu antworten — in der Regel innerhalb von 2 Kalendertagen — und für die Arbeit, wenn wir ein Projekt beginnen. Eine Bewerbung nutzen wir nur, um zu entscheiden, ob wir sprechen, und für diese Gespräche."
+        "body": "Nur um Ihnen zu antworten — in der Regel innerhalb von 2 Kalendertagen — und für die Arbeit, wenn wir ein Projekt beginnen. Eine Bewerbung nutzen wir nur, um zu entscheiden, ob wir sprechen, und für diese Gespräche."
       },
       "share": {
         "title": "Mit wem wir sie teilen",
-        "body": "Wir verkaufen deine Daten nicht. Wenn du die Anfrage über WhatsApp sendest, öffnet sich die Nachricht dort und es gelten die Bedingungen von WhatsApp. Viber öffnet einen Chat, ohne das Formular zu senden. Eine Bewerbung geht über FormSubmit an unsere E-Mail. Wir speichern sie nicht in einer Datenbank auf der Website."
+        "body": "Wir verkaufen Ihre Daten nicht. Wenn Sie die Anfrage über WhatsApp senden, öffnet sich die Nachricht dort und es gelten die Bedingungen von WhatsApp. Viber öffnet einen Chat, ohne das Formular zu senden. Eine Bewerbung geht über FormSubmit an unsere E-Mail. Wir speichern sie nicht in einer Datenbank auf der Website."
       },
       "keep": {
         "title": "Wie lange wir sie behalten",
@@ -642,31 +642,31 @@
         "bodyAnalytics": "Diese Website nutzt nur Cookies, die sie zum Funktionieren braucht. Keine Marketing-Cookies. Besuche zählen wir anonym mit Umami, das keine Cookies setzt und keine personenbezogenen Daten speichert."
       },
       "rights": {
-        "title": "Deine Rechte",
-        "body": "Du kannst Auskunft, Berichtigung oder Löschung verlangen, oder die Nutzung einschränken. Schreib uns. Du kannst dich auch bei der Kommission für den Schutz personenbezogener Daten in Bulgarien beschweren."
+        "title": "Ihre Rechte",
+        "body": "Sie können Auskunft, Berichtigung oder Löschung verlangen, oder die Nutzung einschränken. Schreiben Sie uns. Sie können sich auch bei der Kommission für den Schutz personenbezogener Daten in Bulgarien beschweren."
       },
       "contact": {
         "title": "Kontakt",
-        "body": "Schreib an"
+        "body": "Schreiben Sie an"
       }
     },
     "cookiesTitle": "Cookies",
     "cookiesNote": "In dieser Version gibt es keine Analyse und keine Marketing-Cookies.",
     "cookiesNoteAnalytics": "Keine Marketing-Cookies. Besuche zählen wir anonym mit Umami, ohne Cookies und ohne personenbezogene Daten.",
     "notFoundTitle": "Diese Seite gibt es nicht.",
-    "notFoundNote": "Zurück zum Start, oder schreib uns, wenn du etwas Bestimmtes gesucht hast.",
+    "notFoundNote": "Zurück zum Start, oder schreiben Sie uns, wenn Sie etwas Bestimmtes suchen.",
     "home": "Zum Start",
     "contact": "Kontakt"
   },
   "careers": {
     "title": "Karriere",
-    "lead": "Komm und arbeite mit uns. Du sprichst mit uns, nicht mit einer Personalabteilung.",
+    "lead": "Arbeiten Sie mit uns. Sie sprechen mit uns, nicht mit einer Personalabteilung.",
     "imageAlt": "Menschen unterschiedlicher Herkunft umarmen sich und lächeln gemeinsam",
     "openingsTitle": "Offene Stellen",
-    "openingsLead": "Die offene Rolle ist Vertrieb & Business Development. Wenn du auf andere Art mit uns arbeiten willst, schreib und sag uns wie.",
+    "openingsLead": "Die offene Rolle ist Vertrieb & Business Development. Wenn Sie auf andere Art mit uns arbeiten möchten, schreiben Sie uns.",
     "or": "oder",
     "view": "Stelle ansehen",
-    "write": "Schreib uns",
+    "write": "Schreiben Sie uns",
     "close": "Schließen",
     "schedules": {
       "full": "Vollzeit",
@@ -676,7 +676,7 @@
     "sales": {
       "eyebrow": "Offene Stelle",
       "title": "Vertrieb & Business Development",
-      "lead": "Hilf Unternehmen, mit besseren digitalen Lösungen zu wachsen.",
+      "lead": "Helfen Sie Unternehmen, mit besseren digitalen Lösungen zu wachsen.",
       "apply": "Für diese Rolle bewerben",
       "facts": [
         "Komplett remote",
@@ -687,43 +687,43 @@
       "whyTitle": "Warum Wavsy",
       "why": [
         {
-          "title": "Du lernst direkt von den Gründern",
+          "title": "Sie lernen direkt von den Gründern",
           "body": "Praktische Vertriebserfahrung und Begleitung aus der Nähe."
         },
         {
-          "title": "Du arbeitest an echten Chancen",
-          "body": "Du hilfst Unternehmen, Probleme mit Websites, Software und Automatisierung zu lösen."
+          "title": "Sie arbeiten an echten Chancen",
+          "body": "Sie helfen Unternehmen, Probleme mit Software, KI-Systemen, Websites und Automatisierung zu lösen."
         },
         {
           "title": "Flexibilität und eigene Verantwortung",
-          "body": "Du arbeitest remote, teilst dir deine Zeit ein und trägst deine eigenen Chancen."
+          "body": "Sie arbeiten remote, teilen sich Ihre Zeit ein und tragen Ihre eigenen Chancen."
         }
       ],
       "points": [
         {
-          "label": "Was du machst",
+          "label": "Was Sie machen",
           "items": [
-            "Du findest mögliche Kunden und nimmst Kontakt auf.",
-            "Du führst Bedarfsgespräche, um zu verstehen, was sie brauchen.",
-            "Du erkennst, wo Wavsy einen echten Nutzen bringen kann.",
-            "Du erklärst unsere digitalen Leistungen, mit technischer Hilfe vom Team.",
-            "Du hältst das CRM in Ordnung und kümmerst dich um die Nachfassaktionen.",
-            "Du hilfst bei Angeboten, verhandelst und schließt Aufträge ab.",
-            "Du baust dauerhafte Beziehungen zu Kunden auf."
+            "Sie finden mögliche Kunden und nehmen Kontakt auf.",
+            "Sie führen Bedarfsgespräche, um zu verstehen, was sie brauchen.",
+            "Sie erkennen, wo Wavsy einen echten Nutzen bringen kann.",
+            "Sie erklären unsere digitalen Leistungen, mit technischer Hilfe vom Team.",
+            "Sie halten das CRM in Ordnung und kümmern sich um die Nachfassaktionen.",
+            "Sie helfen bei Angeboten, verhandeln und schließen Aufträge ab.",
+            "Sie bauen dauerhafte Beziehungen zu Kunden auf."
           ]
         },
         {
-          "label": "Wo du arbeitest",
+          "label": "Wo Sie arbeiten",
           "body": "Komplett remote. Wir arbeiten mit Unternehmen weltweit, und viele unserer Kunden sind in Bulgarien."
         },
         {
           "label": "Zeiten",
-          "body": "Vollzeit, Teilzeit oder flexible Zeiten. Du sagst bei der Bewerbung, was dir passt. Wir suchen mehr als eine Person. Stunden sind nicht garantiert."
+          "body": "Vollzeit, Teilzeit oder flexible Zeiten. Sie sagen bei der Bewerbung, was Ihnen passt. Wir suchen mehr als eine Person. Stunden sind nicht garantiert."
         },
         {
           "label": "Vergütung",
           "tone": "pay",
-          "body": "Nur Provision, ohne festes Gehalt. Der Prozentsatz und die Berechnung werden schriftlich vereinbart, bevor du anfängst. Kunden zahlen üblicherweise in zwei Teilen, und deine verdiente Provision kommt nach jedem Zahlungseingang.",
+          "body": "Nur Provision, ohne festes Gehalt. Der Prozentsatz und die Berechnung werden schriftlich vereinbart, bevor Sie anfangen. Kunden zahlen üblicherweise in zwei Teilen, und Ihre verdiente Provision kommt nach jedem Zahlungseingang.",
           "items": [
             "50 % zu Projektbeginn.",
             "50 % zum Projektabschluss."
@@ -731,7 +731,7 @@
         },
         {
           "label": "Woher die Kunden kommen",
-          "body": "Von beiden Seiten. Du kannst eigene Kontakte mitbringen und neue Gespräche öffnen. Wavsy kann dir auch Anfragen weitergeben. Eine feste Anzahl gibt es nicht."
+          "body": "Von beiden Seiten. Sie können eigene Kontakte mitbringen und neue Gespräche öffnen. Wavsy kann Ihnen auch Anfragen weitergeben. Eine feste Anzahl gibt es nicht."
         },
         {
           "label": "Wen wir suchen",
@@ -747,59 +747,59 @@
         },
         {
           "label": "Ausbildung und Mentoring",
-          "body": "Du arbeitest direkt mit den Gründern von Wavsy. Wir bringen dir Bedarfsgespräche bei, den Umgang mit Einwänden, das CRM, Angebote und wie ein Auftrag abgeschlossen wird. Wir sind bei den ersten Gesprächen dabei, geben dir konkretes Feedback und helfen dir, sicher zu werden."
+          "body": "Sie arbeiten direkt mit den Gründern von Wavsy. Wir bringen Ihnen Bedarfsgespräche bei, den Umgang mit Einwänden, das CRM, Angebote und wie ein Auftrag abgeschlossen wird. Wir sind bei den ersten Gesprächen dabei, geben Ihnen konkretes Feedback und helfen Ihnen, sicher zu werden."
         }
       ]
     },
     "open": {
       "eyebrow": "Ohne Anzeige",
-      "title": "Schreib uns einfach",
-      "summary": "Wenn Vertrieb nicht deins ist, gibt es trotzdem ein Gespräch. Erzähl, was du kannst und was du mit uns machen willst.",
+      "title": "Schreiben Sie uns einfach",
+      "summary": "Wenn Vertrieb nicht Ihr Bereich ist, gibt es trotzdem ein Gespräch. Erzählen Sie, was Sie können und was Sie mit uns machen möchten.",
       "points": [
         {
           "label": "Offene Tür",
-          "body": "Wir haben nicht für jeden Menschen eine Anzeige. Wenn du spürst, dass du hier hingehörst, schreib. Wir lesen jede Geschichte."
+          "body": "Wir haben nicht für jeden Menschen eine Anzeige. Wenn Sie spüren, dass Sie hierher gehören, schreiben Sie uns. Wir lesen jede Geschichte."
         }
       ]
     },
     "form": {
-      "heading": "Deine Bewerbung",
+      "heading": "Ihre Bewerbung",
       "name": "Name",
       "email": "E-Mail",
       "phone": "Telefon",
-      "place": "Wo du bist",
+      "place": "Wo Sie sind",
       "linkedin": "LinkedIn",
-      "optionalNote": "Telefon, wo du bist und LinkedIn sind freiwillig.",
-      "schedule": "Wie du arbeiten willst",
-      "story": "Deine Geschichte",
-      "storyHintSales": "Mit deinen Worten. Warum du, warum jetzt, was dich daran zieht. Den Lebenslauf bitten wir später an, wenn wir weitermachen.",
-      "storyHintOpen": "Mit deinen Worten. Was du kannst und was du mit uns machen willst. Den Lebenslauf bitten wir später an, wenn wir weitermachen.",
+      "optionalNote": "Telefon, Ort und LinkedIn sind freiwillig.",
+      "schedule": "Wie Sie arbeiten möchten",
+      "story": "Ihre Geschichte",
+      "storyHintSales": "Mit Ihren Worten. Warum Sie, warum jetzt, was Sie daran reizt. Den Lebenslauf erbitten wir später, wenn wir weitermachen.",
+      "storyHintOpen": "Mit Ihren Worten. Was Sie können und was Sie mit uns machen möchten. Den Lebenslauf erbitten wir später, wenn wir weitermachen.",
       "submit": "Bewerbung senden",
       "pending": "Wird gesendet…",
       "successTitle": "Wir haben sie.",
-      "success": "Wir schreiben dir innerhalb von 2 Kalendertagen.",
-      "privacy": "Das geht nur an uns, damit wir dir antworten können. Mehr steht in der",
+      "success": "Wir schreiben Ihnen innerhalb von 2 Kalendertagen.",
+      "privacy": "Das geht nur an uns, damit wir Ihnen antworten können. Mehr steht in der",
       "privacyLink": "Datenschutzerklärung",
       "privacyNewTab": "Datenschutzerklärung (öffnet in neuem Tab)"
     },
     "errors": {
-      "name": "Schreib deinen Namen.",
+      "name": "Bitte schreiben Sie Ihren Namen.",
       "email": "Die E-Mail sieht nicht gültig aus.",
       "phone": "Die Telefonnummer sieht nicht gültig aus.",
       "place": "Das ist etwas lang.",
       "linkedin": "Das sieht nicht nach einem LinkedIn-Profil aus.",
-      "schedule": "Wähle, wie du arbeiten willst.",
-      "story": "Erzähl uns ein bisschen mehr, mit deinen Worten.",
-      "config": "Das Formular ist nicht eingerichtet. Schreib uns an wavsy.dev@gmail.com",
-      "activate": "In der Inbox wartet eine Bestätigung. Öffne wavsy.dev@gmail.com, aktiviere das Formular und sende noch einmal.",
-      "generic": "Etwas ist schiefgegangen. Versuch es noch einmal oder schreib an die E-Mail."
+      "schedule": "Bitte wählen Sie, wie Sie arbeiten möchten.",
+      "story": "Erzählen Sie uns ein bisschen mehr, mit Ihren Worten.",
+      "config": "Das Formular ist nicht eingerichtet. Schreiben Sie uns an wavsy.dev@gmail.com",
+      "activate": "Im Postfach wartet eine Bestätigung. Öffnen Sie wavsy.dev@gmail.com, aktivieren Sie das Formular und senden Sie noch einmal.",
+      "generic": "Etwas ist schiefgegangen. Bitte versuchen Sie es noch einmal oder schreiben Sie an die E-Mail."
     }
   },
   "portfolio": {
     "title": "Portfolio",
-    "lead": "Websites und Software, die wir gebaut haben. Öffne sie und sieh selbst.",
-    "empty": "Die ersten Projekte sind in Arbeit. Schreib uns, und wir zeigen, woran wir gerade bauen.",
-    "cta": "Schreib uns",
+    "lead": "Plattformen, Software und Websites, die wir gebaut haben. Öffnen Sie sie und sehen Sie selbst.",
+    "empty": "Die ersten Projekte sind in Arbeit. Schreiben Sie uns, und wir zeigen Ihnen, woran wir gerade bauen.",
+    "cta": "Schreiben Sie uns",
     "visit": "Website ansehen",
     "visitAria": "Website von {name} öffnen",
     "imageAlt": "Startseite von {name}",
