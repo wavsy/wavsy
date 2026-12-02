@@ -1,15 +1,15 @@
 {
   "meta": {
-    "homeTitle": "Wavsy — Website that works for you",
-    "homeDescription": "Wavsy builds modern websites and web apps for businesses that want more trust and more enquiries. Two people. Direct contact.",
+    "homeTitle": "Wavsy — We digitalise business",
+    "homeDescription": "Wavsy builds custom software, AI systems and web platforms that run the business. You work directly with the engineers who build them.",
     "servicesTitle": "Services — Wavsy",
-    "servicesDescription": "Websites, web apps, maintenance and automations. Two ways of working. Price is agreed together.",
+    "servicesDescription": "Custom software, AI systems and automations, websites and online shops, maintenance and growth. Price is agreed together.",
     "aiTitle": "Custom AI systems — Wavsy",
     "aiDescription": "AI assistants, agents and automations built around the way your business works. A pilot first, real results, a human always in the loop.",
     "portfolioTitle": "Portfolio — Wavsy",
-    "portfolioDescription": "Selected websites and web apps made by Wavsy.",
+    "portfolioDescription": "Platforms, software and websites built by Wavsy.",
     "aboutTitle": "About — Wavsy",
-    "aboutDescription": "Wavsy is a two-person studio. You speak directly with the people who build the site.",
+    "aboutDescription": "Wavsy is an engineering studio. You speak directly with the people who build the system.",
     "contactTitle": "Contact — Wavsy",
     "contactDescription": "Tell us what you need. We reply within 2 calendar days.",
     "privacyTitle": "Privacy — Wavsy",
@@ -18,7 +18,7 @@
     "cookiesDescription": "Cookie information for wavsy.dev.",
     "careersTitle": "Careers — Wavsy",
     "careersDescription": "Sales & Business Development at Wavsy — fully remote, commission only, with training from the founders. Or write to us without a listing.",
-    "ogImageAlt": "The Wavsy slogan “Website that works for you.” on a dark navy background with a wave and the address wavsy.dev"
+    "ogImageAlt": "The Wavsy slogan “We digitalise business.” on a dark navy background with a wave and the address wavsy.dev"
   },
   "nav": {
     "home": "Home",
@@ -36,8 +36,8 @@
     "main": "Main navigation"
   },
   "footer": {
-    "tagline": "Website that works for you.",
-    "studio": "Two people. Direct contact.",
+    "tagline": "We digitalise business.",
+    "studio": "Software that runs the business. Direct contact with the engineers.",
     "emailLabel": "Email",
     "contactLabel": "Contact",
     "response": "We reply within 2 calendar days.",
@@ -54,9 +54,9 @@
   },
   "hero": {
     "eyebrow": "Wavsy",
-    "titleLine1": "Website that",
-    "titleLine2": "works for you.",
-    "body": "We make modern websites and web apps for businesses that want more trust and more enquiries.",
+    "titleLine1": "We digitalise business.",
+    "titleLine2": "With software that runs it.",
+    "body": "We build custom software, AI systems and web platforms — from the first idea to a system your whole team works on.",
     "primary": "Request a quote",
     "secondary": "See the work",
     "new": "New",
@@ -69,35 +69,35 @@
     "emptyName": "Project",
     "emptyLabel": "Soon",
     "emptyHint": "The first public projects will show up here.",
-    "marquee": "Sites and systems already live",
+    "marquee": "Systems and sites already live",
     "view": "View"
   },
   "services": {
     "title": "What we do",
     "pageTitle": "Services",
-    "lead": "Four things. No packages on this page — the price is agreed together.",
-    "priceNote": "The exact price depends on scope. Better to talk.",
+    "lead": "From one platform to the digitalisation of the whole company. No ready-made packages — scope and price are agreed together.",
+    "priceNote": "The exact price depends on scope and goals. Let us talk.",
     "cta": "Request a quote",
     "items": {
       "websites": {
-        "title": "Websites",
-        "sentence": "A site that presents your business clearly and collects enquiries.",
-        "audience": "For clinics, law firms, restaurants, salons and other services that want to look serious online."
+        "title": "Websites and online shops",
+        "sentence": "Fast sites and shops that present the business clearly and bring enquiries and orders.",
+        "audience": "For companies that need a strong online presence or want to sell online."
       },
       "apps": {
-        "title": "Web applications",
-        "sentence": "A tool around your process — not a template, something you use every day.",
-        "audience": "For businesses that need more than an information site."
+        "title": "Custom software",
+        "sentence": "Platforms, portals and internal systems built around your processes, not around a template.",
+        "audience": "For companies that run on spreadsheets, paper or several unconnected programs and want one system."
       },
       "maintenance": {
-        "title": "Maintenance",
-        "sentence": "We stay after launch. Fixes, small changes, peace of mind.",
-        "audience": "For people who do not want to deal with the site every month."
+        "title": "Maintenance and growth",
+        "sentence": "We stay after launch: security, updates and new features as the business grows.",
+        "audience": "For companies that want the system to work without dealing with the technology."
       },
       "automation": {
-        "title": "AI assistants and automations",
-        "sentence": "An assistant on the site, or automation of repeating work.",
-        "audience": "For businesses that already have a site and want less manual work."
+        "title": "AI systems and automations",
+        "sentence": "AI assistants, agents and automations that take over repetitive work and connect to the tools you already use.",
+        "audience": "For teams that lose hours to manual work, email and copying between systems."
       }
     }
   },
@@ -422,71 +422,71 @@
       "title": "Build and hand over",
       "steps": "Talk and plan → Build → Hand over.",
       "pay": "You pay once. You get full access and the code. Maintenance is optional.",
-      "for": "For companies that have someone technical on their side."
+      "for": "For companies with their own IT team or someone technical."
     },
     "care": {
       "title": "Build and maintain",
       "steps": "Talk and plan → Build → We maintain it every month.",
       "pay": "You pay for the build and a monthly fee. We make the changes.",
-      "for": "For companies that do not want to deal with the site."
+      "for": "For companies that want to focus on their business."
     }
   },
   "faq": {
     "title": "Questions",
     "items": [
       {
-        "q": "How long does a build take?",
-        "a": "A typical business site is online in about 3 weeks once we have copy, photos and a clear brief. A larger shop or app can take longer — we say so in the quote, before we start."
+        "q": "How long does a project take?",
+        "a": "A website is usually online in about 3 weeks once we have copy, photos and a clear brief. A platform or internal system is built in stages, and the deadline for each stage is written in the quote before we start."
       },
       {
         "q": "What is the difference between the two ways of working?",
-        "a": "Build and hand over: we make the site and give you full access and the code. After that, changes are yours unless you add maintenance. Build and maintain: we stay every month and handle the changes."
+        "a": "Build and hand over: we build the system and give you full access and the code. After that, changes are yours unless you add maintenance. Build and maintain: we stay every month and handle the changes."
       },
       {
-        "q": "Can I switch from one to the other later?",
-        "a": "Yes. You can start with a hand-over and add monthly care later. Or stop maintenance and take the site yourself. We explain the switch with no hidden terms."
+        "q": "Can we switch from one to the other later?",
+        "a": "Yes. You can start with a hand-over and add monthly care later. Or stop maintenance and take the system over yourselves. We explain the switch with no hidden terms."
       },
       {
         "q": "What does monthly maintenance include?",
-        "a": "Small copy and page changes, security, backups and help when something breaks. Larger new features are agreed separately. The basic plan is enough for most companies."
+        "a": "Small changes, security, updates, backups and help when something breaks. Larger new features are agreed separately. The basic plan is enough for most companies."
       },
       {
-        "q": "Do I write the copy and provide the photos?",
-        "a": "Yes. You provide the business content — copy, photos, logo. We shape the site around it. If something is missing, we say so before we waste time."
+        "q": "Who prepares the content?",
+        "a": "You know your business, so the copy, photos and data come from you. We shape the system around them. If something is missing, we say so before we waste time."
       },
       {
-        "q": "Do I pay in advance?",
+        "q": "Is there an advance payment?",
         "a": "Yes. 50% at the start, the rest before launch. Scope and price are clear before we begin."
       },
       {
-        "q": "Who owns the site and the code after I pay?",
+        "q": "Who owns the system and the code after payment?",
         "a": "You do. After the final payment you get full access and the code. Nothing is locked on our side."
       },
       {
-        "q": "What if I am not happy with the design?",
+        "q": "What if you do not like the design?",
         "a": "The quote includes two rounds of design revisions. We write down what we will change and we do it. If the scope grows, we say so before we continue."
       },
       {
-        "q": "Do you work with clients outside Sofia?",
-        "a": "Yes. We work with businesses across Bulgaria and abroad. We talk online, and we meet in person when needed."
+        "q": "Do you work with clients outside Bulgaria?",
+        "a": "Yes. We work with companies in Bulgaria and abroad, in Bulgarian, English and German. We talk online, and we meet in person when needed."
       }
     ]
   },
   "process": {
     "title": "How we work",
-    "lead": "A typical business site can be online in about 3 weeks.",
+    "lead": "Every project goes through the same clear steps — from the first talk to a system that works.",
     "steps": [
       {
         "title": "Talk",
-        "body": "You say what you need. We ask what is missing."
+        "body": "You tell us how you work and what you need. We ask what is missing."
       },
       {
         "title": "Quote",
-        "body": "Clear scope and price before we start. No surprises on the way."
+        "body": "Clear scope, deadline and price before we start. No surprises on the way."
       },
       {
         "title": "Build",
-        "body": "We make the site. We write when there is something to see."
+        "body": "We build the system in stages and show you every working step."
       },
       {
         "title": "Launch and care",
@@ -517,10 +517,10 @@
     }
   },
   "team": {
-    "title": "Two people",
+    "title": "Straight to the engineers",
     "pageTitle": "About",
-    "lead": "You speak directly with the people who build the site. No middlemen and no chain of messages.",
-    "body": "Wavsy is a two-person studio. We make sites for small and mid-size service businesses — clinics, law firms, restaurants, consultants and others.",
+    "lead": "You speak directly with the people who build the system. No middlemen and no chain of messages.",
+    "body": "Wavsy is an engineering studio for custom software, AI systems and web platforms. We work with companies across industries — from manufacturing and services to education and sport.",
     "photoPending": "Photo coming",
     "linkedin": "LinkedIn",
     "linkedinAria": "LinkedIn profile of {name}",
@@ -553,20 +553,20 @@
     "title": "Why Wavsy",
     "items": [
       {
-        "display": "~3 weeks",
-        "body": "A typical site is online in about three weeks."
+        "display": "Step by step",
+        "body": "A large system is built in stages. At every step you see a working version."
       },
       {
         "display": "Clear quote",
-        "body": "Scope and price are agreed before we start."
+        "body": "Scope, deadline and price are agreed before we start."
       },
       {
         "display": "After launch",
-        "body": "Maintenance, improvements, assistants — if you need them."
+        "body": "Maintenance, improvements and new features as the business grows."
       },
       {
         "display": "Direct contact",
-        "body": "Two people. No account managers."
+        "body": "You talk to the engineers, not to account managers."
       }
     ]
   },
@@ -594,10 +594,10 @@
     },
     "projectTypes": {
       "empty": "Choose",
-      "website": "Website",
-      "app": "Web application",
+      "website": "Website or online shop",
+      "app": "Custom software or platform",
       "maintenance": "Maintenance",
-      "automation": "AI assistant or automation",
+      "automation": "AI system or automation",
       "unsure": "Not sure"
     },
     "errors": {
@@ -617,7 +617,7 @@
     "privacySections": {
       "who": {
         "title": "Who we are",
-        "body": "Wavsy is a two-person web studio in Sofia, Bulgaria. We decide how the data you send us is used."
+        "body": "Wavsy is a software studio in Sofia, Bulgaria. We decide how the data you send us is used."
       },
       "data": {
         "title": "What we collect",
@@ -691,7 +691,7 @@
         },
         {
           "title": "Work on real business opportunities",
-          "body": "Help companies solve problems through websites, software, and automation."
+          "body": "Help companies solve problems through software, AI systems, websites and automation."
         },
         {
           "title": "Flexibility and ownership",
@@ -796,7 +796,7 @@
   },
   "portfolio": {
     "title": "Portfolio",
-    "lead": "Sites and software we have made. Open them and see for yourself.",
+    "lead": "Platforms, software and sites we have built. Open them and see for yourself.",
     "empty": "The first projects are in progress. Write to us and we will show you what we are making now.",
     "cta": "Write to us",
     "visit": "View site",

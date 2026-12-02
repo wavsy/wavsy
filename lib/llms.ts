@@ -27,7 +27,8 @@ const metaKey: Record<RouteKey, { label: string; description: string }> = {
   careers: { label: "footer.careers", description: "meta.careersDescription" },
 };
 
-export const serviceKeys = ["websites", "apps", "maintenance", "automation"] as const;
+// The order the services are shown in: bigger work first.
+export const serviceKeys = ["apps", "automation", "websites", "maintenance"] as const;
 
 type ServiceText = { title: string; sentence: string; audience: string };
 type AiProduct = { title: string; body: string };
@@ -37,10 +38,12 @@ function intro(full: boolean) {
   return [
     "# Wavsy",
     "",
-    "> Wavsy е студио от София, България. Двама души правят сайтове, онлайн магазини,",
-    "> уеб приложения и AI системи по мярка (асистенти, агенти и автоматизации) за бизнеси.",
-    "> Wavsy is a two-person studio from Sofia, Bulgaria. It builds websites, online shops,",
-    "> web apps and made-to-fit AI systems (assistants, agents and automations) for businesses.",
+    "> Wavsy е инженерно студио от София, България, което дигитализира бизнеса. Изгражда софтуер",
+    "> по поръчка (платформи, портали, вътрешни системи), AI системи по мярка (асистенти, агенти",
+    "> и автоматизации), сайтове и онлайн магазини за фирми в България и чужбина.",
+    "> Wavsy is an engineering studio from Sofia, Bulgaria that digitalises businesses. It builds",
+    "> custom software (platforms, portals, internal systems), made-to-fit AI systems (assistants,",
+    "> agents and automations), websites and online shops for companies in Bulgaria and abroad.",
     "",
     `Контакт / Contact: ${PUBLIC_EMAIL}`,
     `Facebook: ${SOCIAL_LINKS.facebook}`,
