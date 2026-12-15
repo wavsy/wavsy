@@ -13,6 +13,7 @@ const metaKey: Record<RouteKey, { title: string; description: string }> = {
   privacy: { title: "privacyTitle", description: "privacyDescription" },
   cookies: { title: "cookiesTitle", description: "cookiesDescription" },
   careers: { title: "careersTitle", description: "careersDescription" },
+  trasicum: { title: "trasicumTitle", description: "trasicumDescription" },
 };
 
 const ogLocale: Record<Locale, string> = {

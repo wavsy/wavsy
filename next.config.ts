@@ -22,6 +22,7 @@ const publicToInternal = [
   ["/поверителност", "/bg/poveritelnost"],
   ["/бисквитки", "/bg/biskvitki"],
   ["/кариери", "/bg/karieri"],
+  ["/трасикум", "/bg/trasicum"],
   ["/en/services", "/en/uslugi"],
   ["/en/about", "/en/za-nas"],
   ["/en/contact", "/en/kontakti"],
@@ -72,6 +73,7 @@ const nextConfig: NextConfig = {
       { source: "/poveritelnost", destination: "/поверителност", permanent: true },
       { source: "/biskvitki", destination: "/бисквитки", permanent: true },
       { source: "/karieri", destination: "/кариери", permanent: true },
+      { source: "/trasicum", destination: "/трасикум", permanent: true },
       ...calculatorRedirects,
     ];
   },

@@ -4,6 +4,8 @@ import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Button } from "@/components/ui/Button";
+import { currentLocale } from "@/lib/locale";
+import { pathFor } from "@/lib/routes";
 
 // Our own product, shown after the client work. Plain markup without reveal
 // motion, so nothing here starts hidden. The card keeps the product's own
@@ -11,6 +13,7 @@ import { Button } from "@/components/ui/Button";
 export async function OwnProduct() {
   const t = await getTranslations("product");
   const points = t.raw("points") as string[];
+  const locale = await currentLocale();
 
   return (
     <Section tone="white">
@@ -22,10 +25,12 @@ export async function OwnProduct() {
               {t("title")}
             </h2>
             <p className="mt-6 max-w-[46ch] text-[1.0625rem] leading-7 text-ink/80">{t("lead")}</p>
-            <div className="mt-8">
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <Button href={pathFor(locale, "trasicum")}>{t("more")}</Button>
               <Button
                 href="https://trasicum.com"
                 external
+                variant="soft"
                 track={umamiEvent("product-click", { location: "home", product: "trasicum" })}
               >
                 {t("cta")}
