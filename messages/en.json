@@ -72,6 +72,20 @@
     "marquee": "Systems and sites already live",
     "view": "View"
   },
+  "product": {
+    "eyebrow": "Our product",
+    "title": "Trasicum — software for construction companies",
+    "lead": "Besides websites and systems for clients, we build our own product. Trasicum is an app for small and medium construction companies in Bulgaria: the bill of quantities is entered once and the progress certificates are filled from it.",
+    "points": [
+      "Bill of quantities imported from Excel",
+      "Bulgarian forms 19 and 12 with the bill's item numbers",
+      "Amounts calculated by the app, in euro",
+      "Sign-in with a second code"
+    ],
+    "status": "Early access for the first ten companies",
+    "cta": "Visit trasicum.com",
+    "logoAlt": "Trasicum"
+  },
   "services": {
     "title": "What we do",
     "pageTitle": "Services",

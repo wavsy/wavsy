@@ -73,6 +73,20 @@
     "marquee": "Systeme und Websites, die schon laufen",
     "view": "Ansehen"
   },
+  "product": {
+    "eyebrow": "Unser Produkt",
+    "title": "Trasicum — Software für Bauunternehmen",
+    "lead": "Neben Websites und Systemen für Kunden entwickeln wir ein eigenes Produkt. Trasicum ist eine Anwendung für kleine und mittlere Bauunternehmen in Bulgarien: Das Leistungsverzeichnis wird einmal erfasst, die Aufmaß- und Abnahmeprotokolle werden daraus befüllt.",
+    "points": [
+      "Leistungsverzeichnis aus Excel importiert",
+      "Bulgarische Protokolle Nr. 19 und Nr. 12 mit den Positionsnummern",
+      "Beträge von der Anwendung berechnet, in Euro",
+      "Anmeldung mit zweitem Code"
+    ],
+    "status": "Früher Zugang für die ersten zehn Unternehmen",
+    "cta": "Zu trasicum.com",
+    "logoAlt": "Trasicum"
+  },
   "services": {
     "title": "Was wir tun",
     "pageTitle": "Leistungen",
