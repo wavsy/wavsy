@@ -20,7 +20,7 @@
     "careersTitle": "Karriere — Wavsy",
     "careersDescription": "Vertrieb & Business Development bei Wavsy — komplett remote, nur Provision, mit Anleitung von den Gründern. Oder schreiben Sie uns ohne Anzeige.",
     "trasicumTitle": "Trasicum — unser Produkt für Bauunternehmen — Wavsy",
-    "trasicumDescription": "Trasicum ist das eigene Produkt von Wavsy: Software für die Abnahmeprotokolle und Zahlungsunterlagen von Bauunternehmen. Wie es gebaut ist — Sicherheit, zweiter Anmeldecode, exakte Beträge und die bulgarischen Formulare.",
+    "trasicumDescription": "Trasicum ist das eigene Produkt von Wavsy: Software für Bauunternehmen, in der Mengen einmal erfasst und die Unterlagen daraus befüllt werden.",
     "ogImageAlt": "Der Wavsy-Slogan „Wir digitalisieren Unternehmen.“ auf dunkelblauem Hintergrund mit einer Welle und der Adresse wavsy.dev"
   },
   "nav": {
@@ -93,7 +93,7 @@
       "problem": {
         "eyebrow": "Das Problem",
         "title": "Eine Menge, viermal abgeschrieben",
-        "body1": "In einem Bauunternehmen wird dieselbe Menge ins Leistungsverzeichnis eingetragen, dann ins Abnahmeprotokoll, dann in die Rechnung und schließlich in die Zahlungsunterlagen des Sanierungsprogramms. Jede Abschrift ist eine Gelegenheit für einen falschen Betrag oder eine falsche Positionsnummer.",
+        "body1": "In einem Bauunternehmen wird dieselbe Menge ins Leistungsverzeichnis eingetragen, dann ins Abnahmeprotokoll, dann in die Rechnung und schließlich in die Zahlungsunterlagen. Jede Abschrift ist eine Gelegenheit für einen falschen Betrag oder eine falsche Positionsnummer.",
         "body2": "Der Fehler ist mehr als eine Unannehmlichkeit: Solange die Unterlagen nicht vollständig und korrekt sind, kann die Zahlung warten. Deshalb haben wir mit dem trockensten und wichtigsten Teil begonnen — die Daten werden einmal erfasst und die Unterlagen daraus befüllt."
       },
       "built": {
@@ -101,20 +101,20 @@
         "title": "Dieselben Regeln, die wir auch bei Kunden anwenden",
         "items": [
           {
-            "title": "Unternehmen in der Datenbank getrennt",
-            "body": "Jede Zeile trägt ihr Unternehmen, und die Datenbank selbst verweigert fremde Daten (Row Level Security). Der Schutz hängt nicht nur von der Oberfläche ab. Jede Änderung wird protokolliert: wer, was und wann."
+            "title": "Sicherheit ab dem ersten Tag",
+            "body": "Die Daten jedes Unternehmens sind getrennt, die Anmeldung nutzt einen zweiten Code, und jede Änderung hinterlässt eine Spur. Sicherheit wurde nicht am Ende hinzugefügt."
           },
           {
-            "title": "Anmeldung mit zweitem Code",
-            "body": "Passwort plus Code aus einer App auf dem Telefon. Rollenbasierte Rechte: Jede Kollegin und jeder Kollege sieht und ändert nur, was erlaubt ist."
+            "title": "Tests vor jeder Änderung",
+            "body": "Beträge und Zugriffe werden automatisch geprüft, bevor eine Änderung die Menschen erreicht, die mit der Software arbeiten."
           },
           {
-            "title": "Geld in ganzen Cent gerechnet",
-            "body": "Beträge werden als ganze Zahlen in Eurocent berechnet, nicht als Gleitkommazahlen, sodass sich über hundert Zeilen keine Rundungsdifferenzen summieren. Alte Preise in Lewa werden zum festen Kurs von 1,95583 umgerechnet."
+            "title": "Schriftliche Entscheidungen",
+            "body": "Jede wichtige Entscheidung ist mit ihrem Grund festgehalten, damit das System über Jahre gepflegt werden kann."
           },
           {
-            "title": "Die bulgarischen Unterlagen",
-            "body": "Protokolle Nr. 19 und Nr. 12 nach Verordnung Nr. 3, befüllt aus dem Leistungsverzeichnis. Das Verzeichnis wird aus Excel importiert, und die Anwendung zeigt die Zeilen, die sie nicht lesen konnte."
+            "title": "Recherche vor Code",
+            "body": "Wir haben bei der echten Arbeit der Branche angefangen und erst danach Code geschrieben."
           }
         ]
       },
@@ -123,7 +123,7 @@
         "title": "Recherche vor Code, Sicherheit ab dem ersten Tag",
         "lead": "Trasicum ist so gebaut, wie wir Systeme nach Maß bauen. Wenn Ihr Unternehmen ein internes System braucht, kennen wir diesen Weg bereits.",
         "items": [
-          "Zuerst lesen wir die echten Unterlagen und Vorschriften, dann schreiben wir Code.",
+          "Zuerst lernen wir die echte Arbeit der Branche kennen, dann schreiben wir Code.",
           "Sicherheit gehört zur ersten Zeile und wird nicht am Ende ergänzt.",
           "Entscheidungen werden schriftlich festgehalten, jeweils mit Begründung.",
           "Zugriffsregeln und Berechnungen werden vor jeder Änderung mit automatischen Tests geprüft.",
@@ -133,7 +133,14 @@
       "now": {
         "eyebrow": "Stand",
         "title": "Früher Zugang",
-        "body": "Trasicum ist im frühen Zugang für die ersten zehn Bauunternehmen. Tabelle 10.2-3a und das Paket für den Zahlungsantrag des Sanierungsprogramms werden gemeinsam mit den ersten Unternehmen entstehen. Details für Unternehmen und Demo-Anfragen auf trasicum.com."
+        "body": "Trasicum ist im frühen Zugang für die ersten zehn Bauunternehmen. Die Zahlungsunterlagen entstehen gemeinsam mit den ersten Unternehmen. Details und Demo-Anfragen auf trasicum.com.",
+        "model": "Wir arbeiten außerdem an einem eigenen KI-Modell, das wir für das bulgarische Bauwesen trainieren.",
+        "helpsTitle": "Es wird helfen bei",
+        "helps": [
+          "Import aus PDF",
+          "Dem Zahlungspaket",
+          "Antworten mit Quelle"
+        ]
       },
       "yours": {
         "title": "Ein ähnliches System für Ihr Unternehmen?",

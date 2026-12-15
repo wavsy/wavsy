@@ -19,7 +19,7 @@
     "careersTitle": "Careers — Wavsy",
     "careersDescription": "Sales & Business Development at Wavsy — fully remote, commission only, with training from the founders. Or write to us without a listing.",
     "trasicumTitle": "Trasicum — our product for construction companies — Wavsy",
-    "trasicumDescription": "Trasicum is Wavsy’s own product: software for the progress certificates and payment documents of construction companies. How it is built — security, a second sign-in code, exact amounts and the Bulgarian forms.",
+    "trasicumDescription": "Trasicum is Wavsy’s own product: software for construction companies in which quantities are entered once and the documents are filled from them.",
     "ogImageAlt": "The Wavsy slogan “We digitalise business.” on a dark navy background with a wave and the address wavsy.dev"
   },
   "nav": {
@@ -92,7 +92,7 @@
       "problem": {
         "eyebrow": "The problem",
         "title": "One quantity, copied four times",
-        "body1": "In a construction company the same quantity is written into the bill of quantities, then the progress certificate, then the invoice and finally the payment documents for the building renovation programme. Every copy is a chance for a wrong amount or a wrong item number.",
+        "body1": "In a construction company the same quantity is written into the bill of quantities, then the progress certificate, then the invoice and finally the payment documents. Every copy is a chance for a wrong amount or a wrong item number.",
         "body2": "The error is more than an inconvenience: until the documents are complete and correct, the payment can wait. So we started with the dullest and most important part — the data is entered once and the documents are filled from it."
       },
       "built": {
@@ -100,20 +100,20 @@
         "title": "The same rules we apply for clients",
         "items": [
           {
-            "title": "Companies separated in the database",
-            "body": "Every row carries its company and the database itself refuses other companies’ data (Row Level Security). Protection does not depend on the screen alone. Every change is logged: who, what and when."
+            "title": "Security from day one",
+            "body": "Each company’s data is kept apart, sign-in uses a second code, and every change leaves a trace. Security was not added at the end."
           },
           {
-            "title": "Sign-in with a second code",
-            "body": "A password plus a code from an app on the phone. Role-based access: each colleague sees and changes only what they are allowed to."
+            "title": "Tests before every change",
+            "body": "Amounts and access are checked automatically before a change reaches the people who use the software."
           },
           {
-            "title": "Money counted in whole cents",
-            "body": "Amounts are calculated as whole numbers of euro cents, not floating-point numbers, so rounding differences do not pile up across a hundred rows. Old prices in leva are converted at the fixed rate of 1.95583."
+            "title": "Written decisions",
+            "body": "Every important decision is written down with its reason, so the system can be maintained for years."
           },
           {
-            "title": "The Bulgarian documents",
-            "body": "Forms 19 and 12 under Ordinance No. 3, filled from the bill of quantities. The bill is imported from Excel, and the app lists the rows it could not read."
+            "title": "Research before code",
+            "body": "We started from the real work in the industry and wrote code after that."
           }
         ]
       },
@@ -122,7 +122,7 @@
         "title": "Research before code, security from day one",
         "lead": "Trasicum is built the way we build custom systems. If your company needs an internal system, we have already walked this road.",
         "items": [
-          "We read the real documents and regulations first, then write code.",
+          "First we study the real work of the industry, then we write code.",
           "Security is part of the first line, not added at the end.",
           "Decisions are written down, each with its reason.",
           "Access rules and calculations are checked by automated tests before every change.",
@@ -132,7 +132,14 @@
       "now": {
         "eyebrow": "Where we are",
         "title": "Early access",
-        "body": "Trasicum is in early access for the first ten construction companies. Table 10.2-3a and the payment request package for the renovation programme will be built together with the first companies. Details for companies and demo requests are on trasicum.com."
+        "body": "Trasicum is in early access for the first ten construction companies. The payment documents will be built together with the first companies. Details and demo requests are on trasicum.com.",
+        "model": "We are also working on our own AI model, trained for Bulgarian construction.",
+        "helpsTitle": "It will help with",
+        "helps": [
+          "Importing from PDF",
+          "The payment package",
+          "Answers with sources"
+        ]
       },
       "yours": {
         "title": "A similar system for your company?",

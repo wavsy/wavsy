@@ -31,6 +31,7 @@ export default async function TrasicumPage({ params }: PageProps) {
   const t = await getTranslations("product.page");
   const built = t.raw("built.items") as Block[];
   const method = t.raw("method.items") as string[];
+  const helps = t.raw("now.helps") as string[];
 
   return (
     <main id="content" className="bg-paper pb-24 md:pb-32">
@@ -126,6 +127,15 @@ export default async function TrasicumPage({ params }: PageProps) {
               {t("now.title")}
             </h2>
             <p className="mt-6 max-w-[46ch] text-[1.0625rem] leading-8 text-ink/80">{t("now.body")}</p>
+            <p className="mt-4 max-w-[46ch] text-[1.0625rem] leading-8 text-ink/80">{t("now.model")}</p>
+            <p className="mt-4 text-sm font-semibold text-ink">{t("now.helpsTitle")}</p>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {helps.map((item) => (
+                <li key={item} className="rounded-full border border-ink/15 px-3 py-1 text-sm text-ink/80">
+                  {item}
+                </li>
+              ))}
+            </ul>
             <div className="mt-8">
               <Button
                 href={TRASICUM_URL}
