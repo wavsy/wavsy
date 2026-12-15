@@ -12,6 +12,7 @@ export const routeKeys = [
   "privacy",
   "cookies",
   "careers",
+  "trasicum",
 ] as const;
 export type RouteKey = (typeof routeKeys)[number];
 
@@ -26,6 +27,7 @@ export const paths: Record<Locale, Record<RouteKey, string>> = {
     privacy: "/поверителност",
     cookies: "/бисквитки",
     careers: "/кариери",
+    trasicum: "/трасикум",
   },
   en: {
     home: "/en",
@@ -37,6 +39,7 @@ export const paths: Record<Locale, Record<RouteKey, string>> = {
     privacy: "/en/privacy",
     cookies: "/en/cookies",
     careers: "/en/careers",
+    trasicum: "/en/trasicum",
   },
   de: {
     home: "/de",
@@ -48,6 +51,7 @@ export const paths: Record<Locale, Record<RouteKey, string>> = {
     privacy: "/de/datenschutz",
     cookies: "/de/cookies",
     careers: "/de/karriere",
+    trasicum: "/de/trasicum",
   },
 };
 
@@ -61,6 +65,7 @@ const internalFolders: Record<string, RouteKey> = {
   poveritelnost: "privacy",
   biskvitki: "cookies",
   karieri: "careers",
+  trasicum: "trasicum",
 };
 
 export function pathFor(locale: Locale, key: RouteKey) {

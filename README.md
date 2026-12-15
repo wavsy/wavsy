@@ -49,7 +49,7 @@ Typefaces: **Unbounded** for display, **Inter** for body text.
 
 ```
 app/[locale]/   one folder per page: uslugi, portfolio, za-nas, kontakti,
-                poveritelnost, biskvitki, karieri
+                poveritelnost, biskvitki, karieri, trasicum
 components/     home · layout · contact · services · portfolio · team · motion · ui
 lib/            routes, locale, metadata, validation, inquiry, whatsapp, flags
 messages/       bg.json · en.json · de.json — the copy
@@ -72,6 +72,7 @@ paths:
 | Privacy | `/поверителност` | `/en/privacy` | `/de/datenschutz` |
 | Cookies | `/бисквитки` | `/en/cookies` | `/de/cookies` |
 | Careers | `/кариери` | `/en/careers` | `/de/karriere` |
+| Trasicum (our product) | `/трасикум` | `/en/trasicum` | `/de/trasicum` |
 
 The folders under `app/[locale]/` use Latin names internally. The public paths
 are mapped onto them by **rewrites in `next.config.ts`**, not by middleware:

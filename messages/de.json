@@ -19,6 +19,8 @@
     "cookiesDescription": "Cookie-Informationen für wavsy.dev.",
     "careersTitle": "Karriere — Wavsy",
     "careersDescription": "Vertrieb & Business Development bei Wavsy — komplett remote, nur Provision, mit Anleitung von den Gründern. Oder schreiben Sie uns ohne Anzeige.",
+    "trasicumTitle": "Trasicum — unser Produkt für Bauunternehmen — Wavsy",
+    "trasicumDescription": "Trasicum ist das eigene Produkt von Wavsy: Software für Bauunternehmen, in der Mengen einmal erfasst und die Unterlagen daraus befüllt werden.",
     "ogImageAlt": "Der Wavsy-Slogan „Wir digitalisieren Unternehmen.“ auf dunkelblauem Hintergrund mit einer Welle und der Adresse wavsy.dev"
   },
   "nav": {
@@ -26,6 +28,7 @@
     "services": "Leistungen",
     "ai": "KI-Systeme",
     "portfolio": "Portfolio",
+    "trasicum": "Trasicum",
     "about": "Über uns",
     "careers": "Karriere",
     "contact": "Kontakt",
@@ -72,6 +75,79 @@
     "emptyHint": "Die ersten öffentlichen Projekte erscheinen hier.",
     "marquee": "Systeme und Websites, die schon laufen",
     "view": "Ansehen"
+  },
+  "product": {
+    "eyebrow": "Unser Produkt",
+    "title": "Trasicum — Software für Bauunternehmen",
+    "lead": "Neben Websites und Systemen für Kunden entwickeln wir ein eigenes Produkt. Trasicum ist eine Anwendung für kleine und mittlere Bauunternehmen in Bulgarien: Das Leistungsverzeichnis wird einmal erfasst, die Aufmaß- und Abnahmeprotokolle werden daraus befüllt.",
+    "status": "Früher Zugang für die ersten zehn Unternehmen",
+    "cta": "Zu trasicum.com",
+    "more": "Wie wir es gebaut haben",
+    "logoAlt": "Trasicum",
+    "page": {
+      "eyebrow": "Unser Produkt",
+      "title": "Trasicum",
+      "lead": "Das eigene Produkt von Wavsy — Software für kleine und mittlere Bauunternehmen in Bulgarien. Hier zeigen wir, welches Problem es löst, wie es gebaut ist und was das über unsere Arbeitsweise sagt.",
+      "cta": "Zu trasicum.com",
+      "status": "Früher Zugang für die ersten zehn Unternehmen",
+      "problem": {
+        "eyebrow": "Das Problem",
+        "title": "Eine Menge, viermal abgeschrieben",
+        "body1": "In einem Bauunternehmen wird dieselbe Menge ins Leistungsverzeichnis eingetragen, dann ins Abnahmeprotokoll, dann in die Rechnung und schließlich in die Zahlungsunterlagen. Jede Abschrift ist eine Gelegenheit für einen falschen Betrag oder eine falsche Positionsnummer.",
+        "body2": "Der Fehler ist mehr als eine Unannehmlichkeit: Solange die Unterlagen nicht vollständig und korrekt sind, kann die Zahlung warten. Deshalb haben wir mit dem trockensten und wichtigsten Teil begonnen — die Daten werden einmal erfasst und die Unterlagen daraus befüllt."
+      },
+      "built": {
+        "eyebrow": "Wie es gebaut ist",
+        "title": "Dieselben Regeln, die wir auch bei Kunden anwenden",
+        "items": [
+          {
+            "title": "Sicherheit ab dem ersten Tag",
+            "body": "Die Daten jedes Unternehmens sind getrennt, die Anmeldung nutzt einen zweiten Code, und jede Änderung hinterlässt eine Spur. Sicherheit wurde nicht am Ende hinzugefügt."
+          },
+          {
+            "title": "Tests vor jeder Änderung",
+            "body": "Beträge und Zugriffe werden automatisch geprüft, bevor eine Änderung die Menschen erreicht, die mit der Software arbeiten."
+          },
+          {
+            "title": "Schriftliche Entscheidungen",
+            "body": "Jede wichtige Entscheidung ist mit ihrem Grund festgehalten, damit das System über Jahre gepflegt werden kann."
+          },
+          {
+            "title": "Recherche vor Code",
+            "body": "Wir haben bei der echten Arbeit der Branche angefangen und erst danach Code geschrieben."
+          }
+        ]
+      },
+      "method": {
+        "eyebrow": "Was es über unsere Arbeit sagt",
+        "title": "Recherche vor Code, Sicherheit ab dem ersten Tag",
+        "lead": "Trasicum ist so gebaut, wie wir Systeme nach Maß bauen. Wenn Ihr Unternehmen ein internes System braucht, kennen wir diesen Weg bereits.",
+        "items": [
+          "Zuerst lernen wir die echte Arbeit der Branche kennen, dann schreiben wir Code.",
+          "Sicherheit gehört zur ersten Zeile und wird nicht am Ende ergänzt.",
+          "Entscheidungen werden schriftlich festgehalten, jeweils mit Begründung.",
+          "Zugriffsregeln und Berechnungen werden vor jeder Änderung mit automatischen Tests geprüft.",
+          "Wir arbeiten in Etappen, mit einer lauffähigen Version bei jedem Schritt."
+        ]
+      },
+      "now": {
+        "eyebrow": "Stand",
+        "title": "Früher Zugang",
+        "body": "Trasicum ist im frühen Zugang für die ersten zehn Bauunternehmen. Die Zahlungsunterlagen entstehen gemeinsam mit den ersten Unternehmen. Details und Demo-Anfragen auf trasicum.com.",
+        "model": "Wir arbeiten außerdem an einem eigenen KI-Modell, das wir für das bulgarische Bauwesen trainieren.",
+        "helpsTitle": "Es wird helfen bei",
+        "helps": [
+          "Import aus PDF",
+          "Dem Zahlungspaket",
+          "Antworten mit Quelle"
+        ]
+      },
+      "yours": {
+        "title": "Ein ähnliches System für Ihr Unternehmen?",
+        "body": "Wenn in Ihrer Arbeit dieselben Daten an mehreren Stellen abgeschrieben werden, können wir ein System auf dieselbe Weise bauen.",
+        "cta": "Angebot anfragen"
+      }
+    }
   },
   "services": {
     "title": "Was wir tun",

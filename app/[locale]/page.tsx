@@ -1,6 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/home/Hero";
 import { SelectedWork } from "@/components/home/SelectedWork";
+import { OwnProduct } from "@/components/home/OwnProduct";
 import { ServicesIndex } from "@/components/home/ServicesIndex";
 import { Process } from "@/components/home/Process";
 import { Founders } from "@/components/home/Founders";
@@ -31,6 +32,7 @@ export default async function HomePage({ params }: PageProps) {
       <JsonLd data={organization} />
       <Hero />
       <SelectedWork />
+      <OwnProduct />
       <ServicesIndex />
       <Process />
       <Founders />

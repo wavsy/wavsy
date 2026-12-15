@@ -25,6 +25,7 @@ const metaKey: Record<RouteKey, { label: string; description: string }> = {
   privacy: { label: "footer.privacy", description: "meta.privacyDescription" },
   cookies: { label: "footer.cookies", description: "meta.cookiesDescription" },
   careers: { label: "footer.careers", description: "meta.careersDescription" },
+  trasicum: { label: "nav.trasicum", description: "meta.trasicumDescription" },
 };
 
 // The order the services are shown in: bigger work first.

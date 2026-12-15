@@ -18,6 +18,8 @@
     "cookiesDescription": "Cookie information for wavsy.dev.",
     "careersTitle": "Careers — Wavsy",
     "careersDescription": "Sales & Business Development at Wavsy — fully remote, commission only, with training from the founders. Or write to us without a listing.",
+    "trasicumTitle": "Trasicum — our product for construction companies — Wavsy",
+    "trasicumDescription": "Trasicum is Wavsy’s own product: software for construction companies in which quantities are entered once and the documents are filled from them.",
     "ogImageAlt": "The Wavsy slogan “We digitalise business.” on a dark navy background with a wave and the address wavsy.dev"
   },
   "nav": {
@@ -25,6 +27,7 @@
     "services": "Services",
     "ai": "AI systems",
     "portfolio": "Portfolio",
+    "trasicum": "Trasicum",
     "about": "About",
     "careers": "Careers",
     "contact": "Contact",
@@ -71,6 +74,79 @@
     "emptyHint": "The first public projects will show up here.",
     "marquee": "Systems and sites already live",
     "view": "View"
+  },
+  "product": {
+    "eyebrow": "Our product",
+    "title": "Trasicum — software for construction companies",
+    "lead": "Besides websites and systems for clients, we build our own product. Trasicum is an app for small and medium construction companies in Bulgaria: the bill of quantities is entered once and the progress certificates are filled from it.",
+    "status": "Early access for the first ten companies",
+    "cta": "Visit trasicum.com",
+    "more": "How we built it",
+    "logoAlt": "Trasicum",
+    "page": {
+      "eyebrow": "Our product",
+      "title": "Trasicum",
+      "lead": "Wavsy’s own product — software for small and medium construction companies in Bulgaria. Here we explain the problem it solves, how it is built and what that says about the way we work.",
+      "cta": "Visit trasicum.com",
+      "status": "Early access for the first ten companies",
+      "problem": {
+        "eyebrow": "The problem",
+        "title": "One quantity, copied four times",
+        "body1": "In a construction company the same quantity is written into the bill of quantities, then the progress certificate, then the invoice and finally the payment documents. Every copy is a chance for a wrong amount or a wrong item number.",
+        "body2": "The error is more than an inconvenience: until the documents are complete and correct, the payment can wait. So we started with the dullest and most important part — the data is entered once and the documents are filled from it."
+      },
+      "built": {
+        "eyebrow": "How it is built",
+        "title": "The same rules we apply for clients",
+        "items": [
+          {
+            "title": "Security from day one",
+            "body": "Each company’s data is kept apart, sign-in uses a second code, and every change leaves a trace. Security was not added at the end."
+          },
+          {
+            "title": "Tests before every change",
+            "body": "Amounts and access are checked automatically before a change reaches the people who use the software."
+          },
+          {
+            "title": "Written decisions",
+            "body": "Every important decision is written down with its reason, so the system can be maintained for years."
+          },
+          {
+            "title": "Research before code",
+            "body": "We started from the real work in the industry and wrote code after that."
+          }
+        ]
+      },
+      "method": {
+        "eyebrow": "What it says about our work",
+        "title": "Research before code, security from day one",
+        "lead": "Trasicum is built the way we build custom systems. If your company needs an internal system, we have already walked this road.",
+        "items": [
+          "First we study the real work of the industry, then we write code.",
+          "Security is part of the first line, not added at the end.",
+          "Decisions are written down, each with its reason.",
+          "Access rules and calculations are checked by automated tests before every change.",
+          "We work in stages, with a working version at every step."
+        ]
+      },
+      "now": {
+        "eyebrow": "Where we are",
+        "title": "Early access",
+        "body": "Trasicum is in early access for the first ten construction companies. The payment documents will be built together with the first companies. Details and demo requests are on trasicum.com.",
+        "model": "We are also working on our own AI model, trained for Bulgarian construction.",
+        "helpsTitle": "It will help with",
+        "helps": [
+          "Importing from PDF",
+          "The payment package",
+          "Answers with sources"
+        ]
+      },
+      "yours": {
+        "title": "A similar system for your company?",
+        "body": "If the same data is copied into several places in your work, we can build a system the same way.",
+        "cta": "Request a quote"
+      }
+    }
   },
   "services": {
     "title": "What we do",
