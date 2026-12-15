@@ -80,12 +80,6 @@
     "eyebrow": "Unser Produkt",
     "title": "Trasicum — Software für Bauunternehmen",
     "lead": "Neben Websites und Systemen für Kunden entwickeln wir ein eigenes Produkt. Trasicum ist eine Anwendung für kleine und mittlere Bauunternehmen in Bulgarien: Das Leistungsverzeichnis wird einmal erfasst, die Aufmaß- und Abnahmeprotokolle werden daraus befüllt.",
-    "points": [
-      "Leistungsverzeichnis aus Excel importiert",
-      "Bulgarische Protokolle Nr. 19 und Nr. 12 mit den Positionsnummern",
-      "Beträge von der Anwendung berechnet, in Euro",
-      "Anmeldung mit zweitem Code"
-    ],
     "status": "Früher Zugang für die ersten zehn Unternehmen",
     "cta": "Zu trasicum.com",
     "more": "Wie wir es gebaut haben",
@@ -120,7 +114,7 @@
           },
           {
             "title": "Die bulgarischen Unterlagen",
-            "body": "Protokolle Nr. 19 und Nr. 12 nach Verordnung Nr. 3, mit den Positionsnummern des Leistungsverzeichnisses. Das Verzeichnis wird aus Excel importiert, und die Anwendung zeigt die Zeilen, die sie nicht lesen konnte."
+            "body": "Protokolle Nr. 19 und Nr. 12 nach Verordnung Nr. 3, befüllt aus dem Leistungsverzeichnis. Das Verzeichnis wird aus Excel importiert, und die Anwendung zeigt die Zeilen, die sie nicht lesen konnte."
           }
         ]
       },
@@ -139,7 +133,7 @@
       "now": {
         "eyebrow": "Stand",
         "title": "Früher Zugang",
-        "body": "Trasicum ist im frühen Zugang für die ersten zehn Bauunternehmen. Tabelle 10.2-3a und das Paket für den Zahlungsantrag des Sanierungsprogramms entstehen gemeinsam mit ihnen. Details für Unternehmen und Demo-Anfragen auf trasicum.com."
+        "body": "Trasicum ist im frühen Zugang für die ersten zehn Bauunternehmen. Tabelle 10.2-3a und das Paket für den Zahlungsantrag des Sanierungsprogramms werden gemeinsam mit den ersten Unternehmen entstehen. Details für Unternehmen und Demo-Anfragen auf trasicum.com."
       },
       "yours": {
         "title": "Ein ähnliches System für Ihr Unternehmen?",

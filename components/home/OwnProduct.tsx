@@ -12,7 +12,6 @@ import { pathFor } from "@/lib/routes";
 // colours (graphite and signal yellow) so it reads as a separate brand.
 export async function OwnProduct() {
   const t = await getTranslations("product");
-  const points = t.raw("points") as string[];
   const locale = await currentLocale();
 
   return (
@@ -46,14 +45,6 @@ export async function OwnProduct() {
               height={127}
               className="h-auto w-[min(100%,20rem)]"
             />
-            <ul className="mt-8 grid gap-3">
-              {points.map((point) => (
-                <li key={point} className="flex gap-3 leading-7 text-white/85">
-                  <span aria-hidden className="mt-2.5 size-2.5 shrink-0 rounded-sm bg-[#F5B800]" />
-                  {point}
-                </li>
-              ))}
-            </ul>
             <p className="mt-8 inline-block rounded-md bg-[#F5B800] px-3 py-1 text-sm font-semibold text-[#15191D]">
               {t("status")}
             </p>
